@@ -1,6 +1,6 @@
 Welcome to the get-things-done-backend wiki!
 
-##initial response
+## initial response
 ```json
 {
   "resources": {
@@ -766,7 +766,8 @@ Welcome to the get-things-done-backend wiki!
 
 ```
 
-```project response
+## project response
+```json
 {
   "entities": [
     {
