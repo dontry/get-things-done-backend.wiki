@@ -1,6 +1,9 @@
 **Request**: 
+
 URL: https://i.doit.im/api/tasks/complete/9d982fa4-371e-4f3d-8714-584ddcd021c4
+
 METHOD: PUT
+
 BODY:
 ```json
 {
