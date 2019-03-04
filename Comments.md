@@ -15,7 +15,7 @@ method: POST
 
 ```
 
-**Response:
+**Response:**
 ```json
 {
     "code": "200",
